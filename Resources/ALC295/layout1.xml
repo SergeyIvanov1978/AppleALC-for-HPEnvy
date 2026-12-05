@@ -575,11 +575,20 @@
 					</dict>
 				</dict>
 			</dict>
+						<key>LineOut</key>
+			<dict>
+				<key>DefaultVolume</key>
+				<integer>4293722112</integer>
+				<key>MuteGPIO</key>
+				<integer>0</integer>
+			</dict>
 			<key>Outputs</key>
 			<array>
 				<string>Headphone</string>
 				<string>IntSpeaker</string>
+				<string>LineOut</string>
 			</array>
+
 			<key>PathMapID</key>
 			<integer>295</integer>
 		</dict>
