@@ -212,6 +212,8 @@
 								<integer>3</integer>
 							</dict>
 						</array>
+					</array>
+					<array>
 						<array>
 							<dict>
 								<key>Amp</key>
@@ -226,7 +228,7 @@
 									<false/>
 								</dict>
 								<key>NodeID</key>
-								<integer>20</integer>
+								<integer>33</integer>
 							</dict>
 							<dict>
 								<key>Amp</key>
@@ -235,13 +237,13 @@
 									<array>
 										<dict>
 											<key>Bind</key>
-											<integer>3</integer>
+											<integer>1</integer>
 											<key>Channel</key>
 											<integer>1</integer>
 										</dict>
 										<dict>
 											<key>Bind</key>
-											<integer>4</integer>
+											<integer>2</integer>
 											<key>Channel</key>
 											<integer>2</integer>
 										</dict>
@@ -275,7 +277,7 @@
 									<false/>
 								</dict>
 								<key>NodeID</key>
-								<integer>33</integer>
+								<integer>20</integer>
 							</dict>
 							<dict>
 								<key>Amp</key>
