@@ -5666,7 +5666,7 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
-				<dict>
+								<dict>
 					<key>AFGLowPowerState</key>
 					<data>AwAAAA==</data>
 					<key>Codec</key>
@@ -5674,7 +5674,7 @@
 					<key>CodecID</key>
 					<integer>283902613</integer>
 					<key>ConfigData</key>
-					<data>ASccMAEnHQEBJx6mAScfkAE3HPABNx0AATceAAE3H0ABRxwgAUcdEQFHHgcBRx+BAUcMAgFnHPABZx0AAWceAAFnH0ABdxwQAXcdAQF3HhcBdx+QAYcc8AGHHQABhx4BAYcfQAGXHEABlx0QAZcegQGXHwIBpxzwAacdAAGnHgABpx9AAbcc8AG3HQABtx4AAbcfQAG3DAIB1xzwAdcdAAHXHgAB1x9AAecc8AHnHQAB5x4BAecfQAIXHCACFx0QAhceIQIXHwICFwwC</data>
+					<data>ASccMAEnHQEBJx6mAScfkAE3HPABNx0AATceAAE3H0ABRxwwAUcdEQFHHgcBRx+BAUcMAgFnHPABZx0AAWceAAFnH0ABdxwQAXcdAQF3HhcBdx+QAYcc8AGHHQABhx4BAYcfQAGXHEABlx0QAZcegQGXHwIBpxzwAacdAAGnHgABpx9AAbcc8AG3HQABtx4AAbcfQAG3DAIB1xzwAdcdAAHXHgAB1x9AAecc8AHnHQAB5x4BAecfQAIXHCACFx0QAhceIQIXHwICFwwC</data>
 					<key>FuncGroup</key>
 					<integer>1</integer>
 					<key>LayoutID</key>
@@ -5684,6 +5684,7 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
+
 
 
 				<dict>
