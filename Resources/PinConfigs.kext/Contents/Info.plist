@@ -5666,7 +5666,7 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
-										<dict>
+												<dict>
 					<key>AFGLowPowerState</key>
 					<data>AwAAAA==</data>
 					<key>Codec</key>
@@ -5684,6 +5684,7 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
+
 
 				<dict>
 					<key>AFGLowPowerState</key>
