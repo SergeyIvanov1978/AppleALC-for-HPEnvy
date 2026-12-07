@@ -281,25 +281,25 @@
 								</dict>
 							</dict>
 						</dict>
-												<key>DspFunction2</key>
+																		<key>DspFunction2</key>
 						<dict>
 							<key>FunctionInfo</key>
 							<dict>
 								<key>DspFuncInstance</key>
-								<integer>1</integer>
+								<integer>2</integer>
 								<key>DspFuncName</key>
 								<string>DspGainStage</string>
 								<key>DspFuncProcessingIndex</key>
-								<integer>1</integer>
+								<integer>2</integer>
 							</dict>
 							<key>ParameterInfo</key>
 							<dict>
 								<key>1</key>
-								<integer>0</integer>
+								<integer>1</integer>
 								<key>2</key>
-								<integer>1091567616</integer>
+								<integer>1092616192</integer>
 								<key>3</key>
-								<integer>1091567616</integer>
+								<integer>1092616192</integer>
 							</dict>
 							<key>PatchbayInfo</key>
 							<dict>
