@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
-	<string>en</string>
+	 <string>en</string>
 	<key>CFBundleGetInfoString</key>
 	<string>Copyright © 2017 vit9696. All rights reserved.</string>
 	<key>CFBundleIdentifier</key>
