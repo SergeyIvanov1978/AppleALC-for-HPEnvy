@@ -310,7 +310,7 @@
 									<key>PortWidth</key>
 									<integer>1</integer>
 									<key>SourceFuncInstance</key>
-									<integer>0</integer>
+									<integer>1</integer>
 									<key>SourcePortIndex</key>
 									<integer>0</integer>
 								</dict>
@@ -321,7 +321,7 @@
 									<key>PortWidth</key>
 									<integer>1</integer>
 									<key>SourceFuncInstance</key>
-									<integer>0</integer>
+									<integer>1</integer>
 									<key>SourcePortIndex</key>
 									<integer>1</integer>
 								</dict>
